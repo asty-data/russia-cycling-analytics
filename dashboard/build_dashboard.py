@@ -163,7 +163,7 @@ footer {{ margin-top:28px; font-size:13.5px; color:var(--ink2); line-height:1.5;
 <div class="kpis">{"".join(f'<div class="kpi"><b>{v}</b><span>{l}</span></div>' for v, l in kpis)}</div>
 {body}
 <footer>Данные: открытые протоколы и календари гонок (fatracing.ru, Orgeo, MyFinish, RussiaRunning, results.zone, sportident.online). Учтены только гонки с открытыми списками участников, все числа — нижняя граница; 2026 год неполный. На странице только обезличенные агрегаты.
-Автор: Александр Царегородский · <a href="https://github.com/oiltsar/russia-cycling-analytics">код и методы на GitHub</a></footer>
+Автор: Александр Царегородский · <a href="https://github.com/asty-data/russia-cycling-analytics">код и методы на GitHub</a></footer>
 </main></body></html>"""
 (ROOT / "docs").mkdir(exist_ok=True)
 (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8")
